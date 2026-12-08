@@ -119,9 +119,9 @@ docs/releases/           Release notes
 ## Making a release
 
 1. Bump `VERSION` in `scripts/bundle.sh` and add `docs/releases/v<version>.md`.
-2. Commit, then tag and push: `git tag v<version> && git push origin v<version>`.
+2. Push to `main`.
 3. GitHub Actions tests the code, builds the .dmg on macOS, and publishes a
-   release with those notes, the .dmg, and its SHA-256.
+   `v<version>` release with those notes, the .dmg, and its SHA-256.
 
 To build a .dmg locally instead, run `scripts/make_dmg.sh`.
 
